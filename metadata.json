@@ -1,0 +1,6 @@
+{
+  "name": "VNPT Bình Mỹ",
+  "description": "Ứng dụng giới thiệu dịch vụ và đăng ký Internet Cáp Quang VNPT Bình Mỹ với thiết kế chuyên nghiệp và trải nghiệm mượt mà.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
